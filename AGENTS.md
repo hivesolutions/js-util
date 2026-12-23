@@ -26,7 +26,7 @@ yarn test
 - Always update `CHANGELOG.md` according to semantic versioning, mentioning your changes in the unreleased section.
 - Write commit messages using [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 - Never bump the internal package version in `package.json`. This is handled automatically by the release process.
-- TypeScript and Javascript files use CRLF as the line ending.
+- TypeScript and Javascript files use LF as the line ending.
 - The style should respect the "pretty" formatting.
 - The implementation should be done in a way that is compatible with the existing codebase.
 - The commenting style of the project is unique, try to keep commenting style consistent.
@@ -84,7 +84,7 @@ Before committing, ensure that the following operations items check:
 - [ ] Tests pass: `yarn test`
 - [ ] CHANGELOG.md is updated in [Unreleased] section
 - [ ] No debugging print statements or commented-out code
-- [ ] CRLF line endings are preserved
+- [ ] LF line endings are preserved
 
 ## New Release
 
